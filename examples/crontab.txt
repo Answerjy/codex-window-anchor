@@ -1,0 +1,4 @@
+# Alternative to a long-running process: check every 5 minutes.
+# Built-in guards prevent duplicate pings, and the script itself
+# reports how long it would sleep in continuous mode.
+*/5 * * * * /usr/bin/python3 /home/YOU/codex-window-anchor/codex_window_anchor.py --once --enable-ping >> /home/YOU/codex-window-anchor/cron.log 2>&1
