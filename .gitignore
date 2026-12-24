@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+state.json
+window_ping.log
+window_ping.log.1
+window_ping.lock
+empty/
+.env
